@@ -1,4 +1,4 @@
-/node_modules
+/node_modules #Por que elegi esto 
 /public/build
 /public/hot
 /public/storage
